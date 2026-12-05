@@ -1,0 +1,2 @@
+Reflection Response:
+Running unit tests inside an isolated CI container is more reliable because it ensures that the code is tested in a consistent environment, regardless of how it works on an individual developer's machine. It eliminates potential issues caused by differences in software versions, configurations, or installed dependencies. This way, the team can be confident that the code passes the required tests before it gets merged, rather than simply relying on someone saying that it works on their machine.
